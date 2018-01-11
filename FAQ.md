@@ -13,5 +13,5 @@ Our dag architecture prevents against this. Every node notarizes its transaction
 All nodes, galaxies included, are instances of the same application. They all keep track of their local cluster but also run a peer finding sub process which allows new nodes to find a cluster.
 
 ## How does one establish a reputation with proof of meme when they begin?
-They open the constellation app and click a button that says “join the network”. This makes their rep score grow. This will drain your battery and cost data. When they want to leave they must press the “leave the network button” and wait for a minute or so otherwise they will fuck things up for the network and lose points.
+They open the constellation app and click a button that says “join the network”. This makes their rep score grow. This will drain your battery and cost data. When they want to leave they must press the “leave the network button” and wait for a minute to politely disconnect, otherwise they will lose reputation point for introducing network inconsistency.
 
